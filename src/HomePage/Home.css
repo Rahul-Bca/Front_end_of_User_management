@@ -1,0 +1,14 @@
+/* src/pages/Home.css */
+
+.custom-carousel {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.carousel-img {
+  height: 300px;
+  object-fit: cover;
+}
